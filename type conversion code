@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+int main (){
+    int intval = 10;
+    char charval = 'A';
+    
+    int sum= intval+ charval;
+    cout<<"Sum(implicit):"<<sum<<endl;
+    
+    int ascii= (int)charval;
+    cout<< "ASCII of 'A'(explicit):"<< ascii<<endl;
+    
+    float floatval= intval;
+    cout<< "Float value l(implicit):"<< floatval<<endl;
+    
+    float pi= 3.14159;
+    int truncated= (int)pi;
+    cout<< "Truncated pi(explici):"<<truncated <<endl;
+    return 0;
+}
